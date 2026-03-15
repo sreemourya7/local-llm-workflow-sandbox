@@ -1,0 +1,6 @@
+{"question": "What is the instructor email?", "expected": "prof@example.edu"}
+{"question": "What are the office hours?", "expected": "Tue 2-4 PM"}
+{"question": "What is the required textbook?", "expected": "Introduction to AI Systems."}
+{"question": "What is the weekly workload?", "expected": "6-8 hours per week"}
+{"question": "What is the instructor phone number?", "expected": ""}
+{"question": "What are the course prerequisites?", "expected": ""}

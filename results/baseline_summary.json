@@ -1,0 +1,23 @@
+{
+    "standard": {
+        "valid_outputs": 6,
+        "outputs_with_citations": 4,
+        "answered": 4,
+        "correct_status": 6,
+        "answer_match_count": 4
+    },
+    "evidence_first": {
+        "valid_outputs": 6,
+        "outputs_with_citations": 4,
+        "answered": 4,
+        "correct_status": 6,
+        "answer_match_count": 4
+    },
+    "field_extraction": {
+        "valid_outputs": 6,
+        "outputs_with_citations": 4,
+        "answered": 4,
+        "correct_status": 6,
+        "answer_match_count": 4
+    }
+}

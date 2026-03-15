@@ -1,0 +1,6 @@
+{"question": "What is the instructor email?", "expected_answer": "prof@example.edu", "expected_status": "answered"}
+{"question": "What are the office hours?", "expected_answer": "Tue 2-4 PM", "expected_status": "answered"}
+{"question": "What is the required textbook?", "expected_answer": "Introduction to AI Systems.", "expected_status": "answered"}
+{"question": "What is the weekly workload?", "expected_answer": "6-8 hours per week", "expected_status": "answered"}
+{"question": "What is the instructor phone number?", "expected_answer": "", "expected_status": "not_found"}
+{"question": "What are the course prerequisites?", "expected_answer": "", "expected_status": "not_found"}
